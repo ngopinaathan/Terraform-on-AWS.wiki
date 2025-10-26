@@ -22,9 +22,12 @@ terraform apply -var "instance_name=YetAnotherName"     - overriding input varia
 variable types 👍 
 
 1. string
-2. list - a sequence of values of the same type. list has to be in square brackets []
-3. map - a lookup table, matching keys to values, all of the same type
-4. set - an unordered collection of unique values, all of the same type
+2. list - a sequence of values of the same type. list has to be in square brackets []. list(string) which means list of string values. ["10.0.1.0/24","10.0.2.0/24"]
+3. object - they are used to store data values in key value pairs within curly brackets {}
+<img width="808" height="633" alt="image" src="https://github.com/user-attachments/assets/6a9620d4-7a78-48f9-b25a-f2e584583e0e" />![alt](url)
+
+4. map of objects - a lookup table, matching keys to values, all of the same type
+5. set - an unordered collection of unique values, all of the same type
 
 ----------------------------------------------------------
 
